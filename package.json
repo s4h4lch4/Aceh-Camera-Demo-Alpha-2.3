@@ -1,0 +1,1 @@
+{"name":"aceh-camera-demo","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","test":"node --test"},"devDependencies":{"@playwright/test":"1.56.1","vite":"7.2.2"},"dependencies":{"jspdf":"4.2.1","jspdf-autotable":"5.0.9"}}

@@ -1,5 +1,10 @@
 node_modules/
 .next/
 dist/
+.wrangler/
 .env
 .env.local
+.dev.vars
+.dev.vars.*
+demo-*.png
+demo-*.pdf
